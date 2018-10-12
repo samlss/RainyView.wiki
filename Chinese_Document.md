@@ -64,8 +64,8 @@
 # 画云
 云怎么画？
 
-云的形状不可胜举，我这里只实现了一种简单的形状：
-![RainyView](https://img-blog.csdn.net/20181012103747228?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+云的形状不可胜举，我这里只实现了一种简单的形状：<br>
+![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_1.png)
 
 那我们如何通过画笔将其画出来：
 
@@ -73,18 +73,18 @@
 	```
 	path.addRoundRect(RectF rect, float rx, float ry, Direction dir)
 	```
-	![RainyView](https://img-blog.csdn.net/20181012104022760?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+	<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_2.png)
 
 2.在该圆角的矩形的基础上，再画两个圆，左边的为小圆，右边的为大圆，这样就产生了一个最简单的云的图形，
-	![RainyView](https://img-blog.csdn.net/20181012104406257?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+	![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_3.png)
 
 在设置了以下代码之后
 ```
 paint.setStyle(Paint.Style.FILL);
 ```
 
-云的效果如下：
-![RainyView](https://img-blog.csdn.net/20181012103747228?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+云的效果如下：<br>
+![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_1.png)
 
 我们把这个云作为左边的云，那么右边的云怎么画？
 
@@ -151,17 +151,17 @@ private class RainDrop{
 }
 ```
 
-关于上面参数，这里画张图来示例：
-![RainyView](https://img-blog.csdn.net/20181012111447613?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+关于上面参数，这里画张图来示例：<br>
+![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_4.png)
 
 
 **关于斜率**
 我这里开放了一个设置斜率的接口，代表雨滴的一个倾斜度，可以看到下图的雨滴都是倾斜的，就是通过斜率来设置这个倾斜度
-![RainyView](https://img-blog.csdn.net/20181012105640562?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_5.png)
 
 > 斜率：表示一条直线(或曲线的切线)关于(横)坐标轴倾斜程度的量。它通常用直线(或曲线的切线)与(横)坐标轴夹角的正切，或两点的纵坐标之差与横坐标之差的比来表示。
 
-![RainyView](https://img-blog.csdn.net/20181012105830451?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_6.png)
 该直线的斜率为k=(y1-y2)/(x1-x2)
 
 我这里使用了固定的斜率，使所有的雨滴方向一致，如果想将其改为随机值的同学，可以下载源码自行修改。
@@ -191,10 +191,10 @@ k=(y1-y2)/(x1-x2)
 即y1-y2肯定是大于0的，因此
 
 当斜率小于0的时候，雨滴是这样的，即x1-x2 < 0
-![RainyView](https://img-blog.csdn.net/20181012112144646?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_7.png)
 
 当斜率大于0的时候，雨滴是这样的，即x1-x2 > 0
-![RainyView](https://img-blog.csdn.net/20181012112421731?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_8.png)
 
 雨滴动画，由于每一个雨滴对象参数已经定义，在进行动画的时候，只需要根据速度，设置x、y轴的下一个点的坐标就行了
 ```
