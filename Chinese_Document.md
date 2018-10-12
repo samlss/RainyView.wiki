@@ -76,7 +76,7 @@
 	<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_2.png)
 
 2.在该圆角的矩形的基础上，再画两个圆，左边的为小圆，右边的为大圆，这样就产生了一个最简单的云的图形，
-	![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_3.png)
+	<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_3.png)
 
 在设置了以下代码之后
 ```
