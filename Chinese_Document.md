@@ -157,11 +157,11 @@ private class RainDrop{
 
 **关于斜率**
 我这里开放了一个设置斜率的接口，代表雨滴的一个倾斜度，可以看到下图的雨滴都是倾斜的，就是通过斜率来设置这个倾斜度
-![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_5.png)
+<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_5.png)
 
 > 斜率：表示一条直线(或曲线的切线)关于(横)坐标轴倾斜程度的量。它通常用直线(或曲线的切线)与(横)坐标轴夹角的正切，或两点的纵坐标之差与横坐标之差的比来表示。
 
-![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_6.png)
+<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_6.png)
 该直线的斜率为k=(y1-y2)/(x1-x2)
 
 我这里使用了固定的斜率，使所有的雨滴方向一致，如果想将其改为随机值的同学，可以下载源码自行修改。
@@ -191,10 +191,10 @@ k=(y1-y2)/(x1-x2)
 即y1-y2肯定是大于0的，因此
 
 当斜率小于0的时候，雨滴是这样的，即x1-x2 < 0
-![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_7.png)
+<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_7.png)
 
 当斜率大于0的时候，雨滴是这样的，即x1-x2 > 0
-![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_8.png)
+<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_8.png)
 
 雨滴动画，由于每一个雨滴对象参数已经定义，在进行动画的时候，只需要根据速度，设置x、y轴的下一个点的坐标就行了
 ```
