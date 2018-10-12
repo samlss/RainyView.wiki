@@ -161,7 +161,7 @@ private class RainDrop{
 
 > 斜率：表示一条直线(或曲线的切线)关于(横)坐标轴倾斜程度的量。它通常用直线(或曲线的切线)与(横)坐标轴夹角的正切，或两点的纵坐标之差与横坐标之差的比来表示。
 
-<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_6.png)
+<br>![RainyView](https://github.com/samlss/RainyView/blob/master/screenshots/cd_6.png)<br>
 该直线的斜率为k=(y1-y2)/(x1-x2)
 
 我这里使用了固定的斜率，使所有的雨滴方向一致，如果想将其改为随机值的同学，可以下载源码自行修改。
