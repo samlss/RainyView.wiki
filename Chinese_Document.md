@@ -185,8 +185,7 @@ canvas.drawLine(rainDrop.x, rainDrop.y,
 ```
 rainDrop.slope > 0 ? rainDrop.x + rainDrop.xLength : rainDrop.x - rainDrop.xLength
 ```
-这是因为，我们的雨滴是一直往下移动即y是增加的，我们上面知道斜率公式为：
-k=(y1-y2)/(x1-x2)
+这是因为，我们的雨滴是一直往下移动即y是增加的，我们上面知道斜率公式为：k=(y1-y2)/(x1-x2)
 
 即y1-y2肯定是大于0的，因此
 
