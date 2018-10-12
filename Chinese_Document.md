@@ -1,8 +1,10 @@
 # 效果
 
-![RainyView](https://img-blog.csdn.net/20181011193722696?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+![gif1](https://github.com/samlss/RainyView/blob/master/screenshots/screenshot1.gif)
 
-![RainyView](https://img-blog.csdn.net/20181011193740655?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L1NhbWxzcw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
+<br/>
+
+![gif2](https://github.com/samlss/RainyView/blob/master/screenshots/screenshot2.gif)
 
 开始前先做个热身( ˘•灬•˘ )
 
